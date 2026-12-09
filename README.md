@@ -74,6 +74,7 @@ Please read the [Contributing guide](./CONTRIBUTING.md). Thank you to all our [c
 
 ### Go
 
+* [chainpq (Cosmos adapter)](https://github.com/Pantani/chainpq/tree/main/adapters/cosmos) - Experimental post-quantum signing for Cosmos: ML-DSA-65 (FIPS 204) signatures, key format, bech32 addresses, and native SDK multisig from PQHD-derived keys.
 * [Ignite CLI](https://github.com/ignite/cli) - All-in-one platform to build, launch, and maintain any crypto application on a sovereign and secured blockchain. Quickly bootstraps a new Cosmos SDK blockchain with UI and support to create new and work conveniently with existing Cosmos SDK modules.
 
 ### JavaScript
