@@ -278,6 +278,8 @@ Templates to help you get started with building a Cosmos SDK blockchain.
 
 The most up-to-date list of projects built using Cosmos SDK can be found on the [Cosmos Directory](https://cosmos.directory).
 
+* [SwiftNodes](https://swiftnodes.io) - Hosted RPC and WebSocket endpoints for Cosmos ecosystem chains, with a free tier.
+
 ## Wallets
 
 A list of wallets supporting Cosmos chains is <https://cosmos.network/ecosystem/wallets>.
